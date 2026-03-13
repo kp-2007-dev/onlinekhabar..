@@ -1,0 +1,470 @@
+:root{
+    background: rgb(192, 123, 192);
+}
+body{
+    background-color:#bd7070;
+}
+.header{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: space-around;
+    background: rgb(186, 198, 168);
+    padding: 2rem;
+    margin-top: 1rem;
+    
+}
+
+.header-left{
+    background-color: antiquewhite;
+
+}
+.header-right{
+    background-color: rgb(241, 171, 171); 
+}
+.lists{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: space-around;
+    background: rgb(157, 173, 199);
+    padding: 2rem;
+    margin-top: 1rem;
+    list-style: none;
+
+}
+li a{
+    flex-direction: column;
+    color: rgb(rgb(109, 9, 9), green, blue);
+ list-style: none;
+    text-decoration: none;
+
+}
+.subheader{
+    display: flex;
+    align-items:center;
+    justify-content: space-around;
+    background-color: rgb(192, 243, 243);
+    
+}
+
+.rightbuttons{
+    background-color:rgb(248, 242, 233);
+    padding: 20px;
+    cursor: pointer;
+    
+
+}
+.navlinks{
+    width: 80%;
+}
+.btn1:hover{
+    background-color:  rgb(212, 81, 90);
+    color: aliceblue;
+    padding: 30px;
+    border-radius: 20px;
+    gap: 20px;
+}
+.btn1 button{
+
+}
+/* The td that contains the party name + logo */
+
+.electiontable{
+  display: flex;
+  align-items: center;
+  gap: 1000px;
+}
+td img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;        /* makes it circular */
+  object-fit: cover;         /* crops image nicely into circle */
+  border: 2px solid #850b0b;    /* subtle border around logo */
+}
+
+.left-head{
+
+    gap: 20px;
+    justify-content: space-around;
+    background: rgb(178, 185, 196);
+    padding: 2rem;
+    margin-top: 1rem;
+    list-style: none;
+}
+
+
+
+.main-header {
+    width: 100%;
+    max-width: 1200px;
+    height: 120px;
+    background: url("image_0.png") no-repeat;
+    background-size: 100% 100%; /* Important to stretch the header part */
+    background-position: top center;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+    height: 100%;
+    box-sizing: border-box;
+    color: #4a3e2e;
+}
+
+.logo-text {
+    font-size: 3rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.sub-nav {
+    display: flex;
+    gap: 15px;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.sub-nav span {
+    cursor: pointer;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.user-name {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.user-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: url('image_0.png') no-repeat;
+    background-size: auto; /* Allow avatar position */
+    background-position: right 40px top 20px; /* Precise avatar crop from original image */
+    border: 2px solid rgb(199, 164, 164);
+}
+
+/* Grid Container Styling */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* Individual Card Styling */
+.zodiac-card {
+    background-color: rgb(255, 255, 255);
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.2s;
+}
+
+.zodiac-card:hover {
+    transform: translateY(-5px);
+}
+
+.icon-circle {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: #738696;
+    margin-bottom: 15px;
+    background-image: url("image_0.png");
+    background-repeat: no-repeat;
+}
+
+.zodiac-card p {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+/* Individual Icon Positioning (cropping from original image) */
+.aries .icon-circle { background-position: -65px -285px; }
+.taurus .icon-circle { background-position: -230px -285px; }
+.gemini .icon-circle { background-position: -395px -285px; }
+.cancer .icon-circle { background-position: -560px -285px; }
+.leo .icon-circle { background-position: -725px -285px; }
+.virgo .icon-circle { background-position: -890px -285px; }
+
+.libra .icon-circle { background-position: -65px -565px; }
+.scorpio .icon-circle { background-position: -230px -565px; }
+.sagittarius .icon-circle { background-position: -395px -565px; }
+.capricorn .icon-circle { background-position: -560px -565px; }
+.aquarius .icon-circle { background-position: -725px -565px; }
+.pisces .icon-circle { background-position: -890px -565px; }
+
+.mainheader{
+ background-color: yellow;
+}
+/* --- General Styles --- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4; /* General background color */
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.h-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* --- Header --- */
+header {
+    background-color: #333; /* Dark header color */
+    color: #fff;
+    padding: 10px 0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+}
+
+/* --- Feature Section --- */
+.feature-section {
+    background-color: #a0d4d4; /* Section background color */
+    padding: 40px;
+    border-radius: 8px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 2fr 1.5fr 1fr; /* 3-column layout */
+    gap: 20px;
+}
+
+/* --- Card Styles (for articles) --- */
+.card {
+    background-color: #edb5b5;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative; /* For text overlay if needed */
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h2 {
+    margin: 0 0 10px;
+}
+
+/* --- Side List --- */
+.side-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.side-list li {
+    background-color: #dfb0b0;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    justify-content: flex-start; /* Align thumbnail and link to the left */
+    gap: 15px;
+}
+
+.side-list img {
+    width: 60px; /* Small thumbnail size */
+    height: 60px;
+    border-radius: 4px;
+}
+
+.side-list a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+    .site-footer {
+    background-color: #f7f7f7; /* Matching the light gray background */
+    padding: 60px 0 20px; /* Top padding for grid, bottom for content */
+    border-top: 1px solid #e0e0e0;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 1. Main Link Grid Styling */
+.footer-links-grid {
+    display: grid;
+    /* Creating 6 equal columns */
+    grid-template-columns: repeat(6, 1fr); 
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.footer-column h3 {
+    color: #0d4a9f; /* Deep blue from the image */
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 12px;
+}
+
+.footer-column ul li a {
+    text-decoration: none;
+    color: #555; /* Neutral text color */
+    font-size: 0.95rem;
+    font-weight: 400;
+    transition: color 0.2s ease;
+}
+
+.footer-column ul li a:hover {
+    color: #0d4a9f; /* Hover color */
+}
+
+/* App Links Specific Styling */
+.app-links-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.app-store-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.store-button img {
+    width: 135px; /* Adjust size based on your asset */
+    height: auto;
+    border-radius: 4px;
+}
+
+/* 2. Bottom Copyright Bar Styling */
+.footer-bottom-bar {
+    border-top: 1px solid #e0e0e0;
+    padding-top: 30px;
+    display: grid;
+    /* Grid layout for logo, info blocks, and copyright */
+    grid-template-columns: auto 1fr auto auto;
+    align-items: start; /* Align content to the top */
+    gap: 30px;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.footer-logo {
+    width: 180px; /* Standard size for the OnlineKhabar logo */
+    height: auto;
+}
+
+.middle-section {
+    display: flex;
+    justify-content: space-around;
+    border-right: 1px solid #e0e0e0;
+    padding-right: 20px;
+}
+
+.info-block {
+    text-align: left;
+}
+
+.info-block .name {
+    font-weight: 600;
+    color: #444;
+    margin-top: 5px;
+}
+
+.contact-section p {
+    margin: 0;
+    margin-bottom: 5px;
+}
+
+.contact-section .email {
+    color: #0d4a9f;
+    font-weight: 500;
+}
+
+.right-section.copyright-icons {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.social-icons a {
+    color: #888;
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.social-icons a:hover {
+    color: #0d4a9f;
+}
+
+.copyright-text {
+    font-size: 0.8rem;
+    margin: 0;
+}
